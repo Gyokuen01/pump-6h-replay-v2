@@ -1,8 +1,8 @@
 # Relay Ladder — Pump.fun 6h Paper Replay v2
 
-![make.fun](https://img.shields.io/badge/make.fun-LIVE-brightgreen)
-![pump.fun replay](https://img.shields.io/badge/pump.fun%20replay-LIVE-blue)
-![paper trading](https://img.shields.io/badge/paper%20trading-LIVE-orange)
+[![make.fun competition](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/Gyokuen01/pump-6h-replay-v2/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/Gyokuen01/pump-6h-replay-v2/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
 
 A deterministic paper-trading bot for the make.fun Pump.fun 6h free
 paper replay (Dec 13 round). Paper money only; no real funds are traded.
